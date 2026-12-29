@@ -117,7 +117,7 @@ h1,h2,h3{font-family:var(--font-head);color:var(--ink);line-height:1.2;margin:0 
 
 /* ---------- Unsubscribe ---------- */
 .unsub-hero{background:linear-gradient(90deg,#d9effb 0%,#29aae2 22%,#29aae2 100%)}
-.unsub-hero img{width:100%;height:clamp(220px,44vw,600px);object-fit:cover}
+.unsub-hero img{width:100%;max-width:1200px;margin:0 auto;-webkit-mask-image:linear-gradient(90deg,transparent 21%,#000 22%);mask-image:linear-gradient(90deg,transparent 21%,#000 22%)}
 .unsub-card-sec{padding:90px 20px}
 .unsub-card{max-width:880px;margin:0 auto;display:grid;grid-template-columns:270px 1fr;background:#fff;border:1px solid var(--line);
   border-radius:22px;box-shadow:0 20px 50px rgba(41,170,226,.12);padding:40px}
